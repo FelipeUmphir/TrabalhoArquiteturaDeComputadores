@@ -56,4 +56,5 @@ mostra_primos:
 	syscall 
 	
 	j primos
+	
 final:
