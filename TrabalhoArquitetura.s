@@ -15,7 +15,7 @@ verifica:
 	ble $t0, 1, verifica
 	
 	add $t1, $zero, 1
-	move $t2, $t1
+	add $t2, $t1, 0
 	
 	li $v0, 4
 	la $a0, msg3
